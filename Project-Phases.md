@@ -1,9 +1,9 @@
-Phase 1 — Dataset and environment
+Phase 1 — Dataset and environment <br>
 [ ] Verify Spark and HDFS cluster <br>
-[ ] Download Movies and TV reviews
-[ ] Download product metadata
-[ ] Inspect schemas and record counts
-[ ] Upload raw data to HDFS
+[ ] Download Movies and TV reviews <br>
+[ ] Download product metadata <br>
+[ ] Inspect schemas and record counts <br>
+[ ] Upload raw data to HDFS <br>
 
 
 Phase 2 — Data cleaning
