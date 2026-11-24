@@ -1,5 +1,4 @@
 Phase 1 — Dataset and environment <br>
--  Verify Spark and HDFS cluster <br>
 -  Download Movies and TV reviews <br>
 -  Download product metadata <br>
 -  Inspect schemas and record counts <br>
