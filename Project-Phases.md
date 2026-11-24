@@ -1,0 +1,39 @@
+Phase 1 — Dataset and environment
+[ ] Verify Spark and HDFS cluster
+[ ] Download Movies and TV reviews
+[ ] Download product metadata
+[ ] Inspect schemas and record counts
+[ ] Upload raw data to HDFS
+
+
+Phase 2 — Data cleaning
+[ ] Remove invalid and duplicate reviews
+[ ] Convert timestamps into dates
+[ ] Join reviews and metadata
+[ ] Investigate duplicate movie editions
+[ ] Save cleaned data as Parquet
+
+
+Phase 3 — Research analysis
+[ ] Calculate annual average ratings
+[ ] Calculate negative-review percentages
+[ ] Compare early and late reviews of the same product
+[ ] Fit temporal regression models
+[ ] Generate charts and interpret findings
+
+
+Phase 4 — Machine learning
+[ ] Create training, validation and test splits
+[ ] Build baseline rating predictor
+[ ] Train ALS model
+[ ] Evaluate RMSE and MAE
+[ ] Generate Top-K recommendations
+[ ] Evaluate recommendation ranking
+
+
+Phase 5 — Final deliverables
+[ ] Create software demonstration
+[ ] Complete results and discussion
+[ ] Write final report
+[ ] Prepare presentation
+[ ] Test the complete workflow
