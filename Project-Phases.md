@@ -30,9 +30,9 @@ Phase 4 — Machine learning <br>
 -  Evaluate recommendation ranking <br>
 
 
-Phase 5 — Final deliverables
-[ ] Create software demonstration
-[ ] Complete results and discussion
-[ ] Write final report
-[ ] Prepare presentation
-[ ] Test the complete workflow
+Phase 5 — Final deliverables <br>
+-  Create software demonstration <br>
+-  Complete results and discussion <br>
+-  Write final report <br>
+-  Prepare presentation <br>
+-  Test the complete workflow <br>
