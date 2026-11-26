@@ -11,7 +11,7 @@ In our project, we look at how customer ratings and the percentage of negative r
 <img width="500" height="300" alt="01_overall_ratings" src="https://github.com/user-attachments/assets/040090e6-7da3-4347-bf7c-a2e1d09fb92c" />
 
 2. Same-product analysis
-Same-product analysis examines how ratings for the same individual product change over time.
+Same-product analysis examines how ratings for the same individual product (movies or shows) change over time.
 - **Same-product analysis:** Among 15,005 products, 53.46% showed improving ratings, 35.07% showed declining ratings, and 11.48% remained relatively stable. we track individual products throughout their reviewing histories.
 
 <img width="500" height="300" alt="02_same_product" src="https://github.com/user-attachments/assets/2a128806-d2aa-4ed3-a3f4-2dd681be3dc2" />
