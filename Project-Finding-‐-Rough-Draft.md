@@ -24,4 +24,9 @@ These findings help address the professor's concern about separating temporal ra
 
 I'm doing statistical now to determine whether calendar-year rating declines remain significant after controlling for stable differences between individual products.
 
-I've attached charts illustrating the main findings.
+I've attached charts for the findings above.
+<img width="1417" height="789" alt="03_product_age" src="https://github.com/user-attachments/assets/91440da6-e267-41ad-8e22-1f3f905052d2" />
+<img width="1777" height="789" alt="04_review_activity" src="https://github.com/user-attachments/assets/030b5f5c-6a1b-4869-8de8-5d8b0feec979" />
+<img width="1777" height="879" alt="05_age_matched" src="https://github.com/user-attachments/assets/eadc8571-9cd2-453f-b466-df6bc8ab36d3" />
+<img width="1777" height="843" alt="01_overall_ratings" src="https://github.com/user-attachments/assets/394a5f49-5068-4807-9cd3-444391c0d1d1" />
+<img width="1417" height="788" alt="02_same_product" src="https://github.com/user-attachments/assets/31fe44e0-8bcf-40e3-9ecd-d3facafe24ef" />
