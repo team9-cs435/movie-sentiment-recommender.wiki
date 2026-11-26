@@ -3,7 +3,7 @@ Hey team,
 I've completed the initial sentimental anlysis using PySpark and mathplotlib. Here are some findings related to our main research question: **Do movie and television reviews become harsher over time?** 
 
 
-1. Temporal analysis examines how data changes over calendar time.
+1. Temporal analysis examines how sentiment data changes over calendar time.
 
 In our project, we look at how customer ratings and the percentage of negative reviews change from 1997 to 2023, regardless of which products are being reviewed.
 - **Overall rating trends:** Across 17.3 million reviews, average ratings declined from 4.307 in 2016 to 3.959 in 2021, while negative reviews increased from 10.23% to 22.35%. However, ratings did not decline consistently throughout the entire dataset.
