@@ -1,6 +1,12 @@
 Hey team,
 
-I've completed the initial temporal analysis, same-product analysis, and product-age analysis using PySpark. Here are some interesting findings related to our main research question: **Do movie and television reviews become harsher over time?**
+I've completed the initial sentimental anlysis using PySpark and mathplotlib. Here are some interesting findings related to our main research question: **Do movie and television reviews become harsher over time?** 
+
+** Temporal analysis examines overall customer rating trends across calendar years to identify periods when ratings improve or decline.
+
+Same-product analysis tracks ratings for individual products throughout their reviewing histories to reduce the influence of stable differences in product quality.
+
+Product-age analysis examines how ratings and review activity change as products age. We also compare similarly aged products across different calendar years to investigate whether product aging explains declining ratings. **
 
 1. Temporal analysis
 Temporal analysis examines how data changes over calendar time.
@@ -15,8 +21,7 @@ Same-product analysis examines how ratings for the same individual product chang
 Instead of comparing all movies in 2016 against all movies in 2021, we track individual products throughout their reviewing histories.
 - **Product-age analysis:** Using the first observed review year as a proxy for product age, products aged 11+ years received an average rating of 4.507, compared to 4.161 for products aged 0–2 years.
 
-Product-age analysis
-Product-age analysis examines how customer ratings change according to how long a product has existed or been observed, rather than the calendar year alone.
+
 - **Declining customer interest:** Review activity decreased by approximately 71% between observed ages 1 and 15, while average ratings increased. This suggests that declining review activity does not necessarily lead to harsher reviews.
 - **Age-matched analysis:** All four product-age groups experienced declining ratings between 2016 and 2021, suggesting that changes in product-age composition alone cannot fully explain the overall decline.
 
